@@ -46,8 +46,8 @@ const Herosection = () => {
               TEE{" "}
               <span className="italic text-[#D4A] ">
                 WEBSITE <br />
-              </span>{" "}
-              DEVELOPER.{" "}
+              </span>
+              DEV
             </h1>
             <h5 className="text-xl lg:text-2xl py-3">
               <TextType
