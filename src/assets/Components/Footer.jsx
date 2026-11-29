@@ -24,17 +24,17 @@ const Footer = () => {
             <h1 className='text-2xl font-medium'>TEE WEBSITE DEV</h1>
 
             <div className='flex gap-2 py-3 text-white/80'>
-                <div className='hover:text-[#D4A] hover:scale-150 transition-all duration-200'>< FaTwitter size={15}/></div>
-                <div className='hover:text-[#D4A] hover:scale-150 transition-all duration-200'>< CiFacebook size={15}/></div>
-                <div className='hover:text-[#D4A] hover:scale-150 transition-all duration-200'> < FaLinkedin size={15}/></div>
-                <div className='hover:text-[#D4A] hover:scale-150 transition-all duration-200'>< FaInstagram size={15}/></div>
-                <div className='hover:text-[#D4A] hover:scale-150 transition-all duration-200'>< FaTiktok size={15}/></div>
+                <div className='hover:text-blue-600 hover:scale-150 transition-all duration-200'>< FaTwitter size={15}/></div>
+                <div className='hover:text-blue-600 hover:scale-150 transition-all duration-200'>< CiFacebook size={15}/></div>
+                <div className='hover:text-blue-600 hover:scale-150 transition-all duration-200'> < FaLinkedin size={15}/></div>
+                <div className='hover:text-blue-600 hover:scale-150 transition-all duration-200'>< FaInstagram size={15}/></div>
+                <div className='hover:text-blue-600 hover:scale-150 transition-all duration-200'>< FaTiktok size={15}/></div>
             </div>
         </div>
 
         <div>
             <h1>
-                Frontend Web Developer Crafting clean and responsive web experiences.
+                Fullstack Web Developer Crafting clean and responsive web experiences.
             </h1>
             
         </div>
@@ -44,15 +44,15 @@ const Footer = () => {
 
         <div className='mb-2'>
             <h1 className='font-bold text-lg'>Quick Links</h1>
-            <div className='border-t-2  border-[#D4A] w-20 '></div>
+            <div className='border-t-2  border-blue-600 w-20 '></div>
         </div>
 
         <div>
             <ul className='flex flex-col gap-1'>
-               <Link to="/" ><li className='hover:underline hover:text-[#f709cf] '>Home</li></Link>
-               <Link to="/About"><li  className='hover:underline hover:text-[#f709cf] '>About</li></Link>  
-               <Link to="/Ourservice"><li className='hover:underline hover:text-[#f709cf] '>Services</li></Link> 
-                <Link to="/Contact"><li className='hover:underline hover:text-[#f709cf] '>Contact</li></Link>
+               <Link to="/" ><li className='hover:underline hover:text-blue-600 '>Home</li></Link>
+               <Link to="/About"><li  className='hover:underline hover:text-blue-600 '>About</li></Link>  
+               <Link to="/Ourservice"><li className='hover:underline hover:text-blue-600 '>Services</li></Link> 
+                <Link to="/Contact"><li className='hover:underline hover:text-blue-600 '>Contact</li></Link>
 
             </ul>
         </div>
@@ -62,15 +62,16 @@ const Footer = () => {
 
         <div className='mb-2'>
             <h1 className='font-bold text-lg'>Skills</h1>
-            <div className='border-t-2  border-[#D4A] w-20 '></div>
+            <div className='border-t-2  border-blue-600 w-20 '></div>
         </div>
 
         <div>
             <ul className='flex flex-col gap-1'>
-                <li className='hover:underline hover:text-[#f709cf] '>HTML&CSS</li>
-                <li className='hover:underline hover:text-[#f709cf] '>JavaScript</li>
-                <li className='hover:underline hover:text-[#f709cf] '>React.js</li>
-                <li className='hover:underline hover:text-[#f709cf] '>Responsive Design</li>
+                <li className='hover:underline hover:text-blue-600 '>HTML&CSS</li>
+                <li className='hover:underline hover:text-blue-600 '>JavaScript</li>
+                <li className='hover:underline hover:text-blue-600 '>React.js</li>
+                <li className='hover:underline hover:text-blue-600 '>PHP</li>
+                <li className='hover:underline hover:text-blue-600 '>Laravel</li>
             </ul>
         </div>
     </div>
@@ -80,15 +81,15 @@ const Footer = () => {
 
         <div className='mb-2'>
             <h1 className='font-bold text-lg'>Resources</h1>
-            <div className='border-t-2  border-[#D4A] w-20 '></div>
+            <div className='border-t-2  border-blue-600 w-20 '></div>
         </div>
 
         <div>
             <ul className='flex flex-col gap-1'>
-                <li className='hover:underline hover:text-[#f709cf] '>GitHub</li>
-                <li className='hover:underline hover:text-[#f709cf] '>Dribble</li>
-                <li className='hover:underline hover:text-[#f709cf] '>CodePen</li>
-                <li className='hover:underline hover:text-[#f709cf] '>LinkeDin</li>
+                <li className='hover:underline hover:text-blue-600 '>GitHub</li>
+                <li className='hover:underline hover:text-blue-600 '>Dribble</li>
+                <li className='hover:underline hover:text-blue-600 '>CodePen</li>
+                <li className='hover:underline hover:text-blue-600 '>LinkeDin</li>
             </ul>
         </div>
     </div>
@@ -98,16 +99,16 @@ const Footer = () => {
 
         <div className='mb-2'>
             <h1 className='font-bold text-lg'>Connect</h1>
-            <div className='border-t-2  border-[#D4A] w-20 '></div>
+            <div className='border-t-2  border-blue-600 w-20 '></div>
         </div>
 
         <div>
             <ul className='flex flex-col gap-1'>
-                <li className='hover:underline hover:text-[#f709cf] '>Twitter</li>
-                <li className='hover:underline hover:text-[#f709cf] '>Instagram</li>
-                <li className='hover:underline hover:text-[#f709cf] '>Tiktok</li>
-                <li className='hover:underline hover:text-[#f709cf] '>Facebook</li>
-                <li className='hover:underline hover:text-[#f709cf] '><a href={whatsappurl}>WhatsApp</a></li>
+                <li className='hover:underline hover:text-blue-600 '>Twitter</li>
+                <li className='hover:underline hover:text-blue-600 '>Instagram</li>
+                <li className='hover:underline hover:text-blue-600 '>Tiktok</li>
+                <li className='hover:underline hover:text-blue-600 '>Facebook</li>
+                <li className='hover:underline hover:text-blue-600 '><a href={whatsappurl}>WhatsApp</a></li>
 
             </ul>
         </div>

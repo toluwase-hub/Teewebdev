@@ -43,7 +43,7 @@ const Contactusherosection = () => {
      <div className="absolute inset-0 bg-black/80"></div>
       <div className="contains absolute inset-0   items-center   flex justify-between    gap-20 text-white leading-relaxed">
             <div className='mt-8 reveal'>
-            <h1 className='text-6xl font-medium lg:text-7xl lg:font-bold' >CONTACT TEE  <span className='italic text-[#D4A] '>WEBSITE <br /></span> DEV </h1>
+            <h1 className='text-6xl font-medium lg:text-7xl lg:font-bold' >CONTACT TEE  <span className='italic text-blue-600 '>WEBSITE <br /></span> DEV </h1>
             <h5 className='text-xl lg:text-2xl py-3'>
               <TextType
                 text={[
@@ -67,7 +67,7 @@ const Contactusherosection = () => {
             </h5>
 
 <div className='flex  gap-5 mt-4 lg:mt-8'>
-                   <a href={mailtolink}><button className=' p-2 px-4 py-3 rounded-md bg-[#D4A] font-bold '><span className='flex items-center gap-2'>
+                   <a href={mailtolink}><button className=' p-2 px-4 py-3 rounded-md bg-blue-600 font-bold '><span className='flex items-center gap-2'>
                         <span><MdOutlineMail /></span><span>Email</span>
                         </span></button>
                         </a>

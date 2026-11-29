@@ -25,14 +25,14 @@ const AskedQuestion = () => {
 
   return (
     <div className="contains py-15 ">
-      <h1 className="text-center font-bold text-[#D4A] text-xl lg:text-2xl mb-2">
+      <h1 className="text-center font-bold text-blue-600 text-xl lg:text-2xl mb-2">
         FREQUENTLY ASKED QUESTIONS
       </h1>
       <div className="flex flex-col  items-center gap-6">
         <h1 className="text-2xl lg:text-4xl font-bold text-black/80 text-center">
           What Our Clients Want to Know
         </h1>
-        <div className="border-t-3  border-[#D4A] w-20 "></div>
+        <div className="border-t-3  border-blue-600 w-20 "></div>
       </div>
 
       <div className="flex flex-col gap-5 pt-20 max-w-250 m-auto">
@@ -41,7 +41,7 @@ const AskedQuestion = () => {
           className="reveal8 items-center  shadow-lg rounded-2xl px-5 py-5 bg-black/3 group hover:shadow-2xl transition-all duration-300"
         >
           <div className="flex justify-between  ">
-            <h1 className="font-medium text-md lg:text-xl group-hover:text-[#D4A]">
+            <h1 className="font-medium text-md lg:text-xl group-hover:text-blue-600">
               What types of websites do you build?
             </h1>
             <div>
@@ -73,7 +73,7 @@ const AskedQuestion = () => {
           className="reveal8 items-center  shadow-lg rounded-2xl px-5 py-5 bg-black/3 group hover:shadow-2xl transition-all duration-300"
         >
           <div className="flex justify-between  ">
-            <h1 className="font-medium text-md lg:text-xl group-hover:text-[#D4A]">
+            <h1 className="font-medium text-md lg:text-xl group-hover:text-blue-600">
               What technologies do you use?
             </h1>
             <div>
@@ -105,7 +105,7 @@ const AskedQuestion = () => {
           className=" reveal8 items-center  shadow-lg rounded-2xl px-5 py-5 bg-black/3 group hover:shadow-2xl transition-all duration-300"
         >
           <div className="flex justify-between  ">
-            <h1 className="font-medium text-md lg:text-xl group-hover:text-[#D4A]">
+            <h1 className="font-medium text-md lg:text-xl group-hover:text-blue-600">
               How long does it take to build a website?
             </h1>
             <div>
@@ -136,7 +136,7 @@ const AskedQuestion = () => {
           className=" reveal8 items-center  shadow-lg rounded-2xl px-5 py-5 bg-black/3 group hover:shadow-2xl transition-all duration-300"
         >
           <div className="flex justify-between  ">
-            <h1 className="font-medium text-md lg:text-xl group-hover:text-[#D4A]">
+            <h1 className="font-medium text-md lg:text-xl group-hover:text-blue-600">
               Do you offer website maintenance after launch?
             </h1>
             <div>
@@ -167,7 +167,7 @@ const AskedQuestion = () => {
           className="reveal8 items-center  shadow-lg rounded-2xl px-5 py-5 bg-black/3 group hover:shadow-2xl transition-all duration-300"
         >
           <div className="flex justify-between  ">
-            <h1 className="font-medium text-md lg:text-xl group-hover:text-[#D4A]">
+            <h1 className="font-medium text-md lg:text-xl group-hover:text-blue-600">
               Will my website be mobile-friendly?
             </h1>
             <div>
@@ -198,7 +198,7 @@ const AskedQuestion = () => {
           className="reveal8 items-center  shadow-lg rounded-2xl px-5 py-5 bg-black/3 group hover:shadow-2xl transition-all duration-300"
         >
           <div className="flex justify-between  ">
-            <h1 className="font-medium text-md lg:text-xl group-hover:text-[#D4A]">
+            <h1 className="font-medium text-md lg:text-xl group-hover:text-blue-600">
               Can you redesign an existing website?
             </h1>
             <div>
@@ -229,7 +229,7 @@ const AskedQuestion = () => {
           className="reveal8 items-center  shadow-lg rounded-2xl px-5 py-5 bg-black/3 group hover:shadow-2xl transition-all duration-300"
         >
           <div className="flex justify-between  ">
-            <h1 className="font-medium text-md lg:text-xl group-hover:text-[#D4A]">
+            <h1 className="font-medium text-md lg:text-xl group-hover:text-blue-600">
               How do we get started on a project?
             </h1>
             <div>

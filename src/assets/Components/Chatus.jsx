@@ -33,14 +33,14 @@ const Chatus = () => {
   const whatsappurl = `https://wa.me/${PhoneNumber}?text=${message}`;
   return (
     <div className="contains py-10 ">
-      <h1 className="text-center font-bold text-[#D4A] text-xl lg:text-2xl mb-2">
+      <h1 className="text-center font-bold text-blue-600 text-xl lg:text-2xl mb-2">
         Contact Us
       </h1>
       <div className="flex flex-col  items-center gap-6 reveal9">
         <h1 className="text-2xl lg:text-4xl font-bold text-black/80 text-center">
           Reach Out For Inquiries Or Support
         </h1>
-        <div className="border-t-3  border-[#D4A] w-20 "></div>
+        <div className="border-t-3  border-blue-600 w-20 "></div>
       </div>
 
       <div className="py-10">
@@ -54,7 +54,7 @@ const Chatus = () => {
             <div>
               <FaRocketchat
                 size={60}
-                className="bg-[#D4A] group-hover:scale-105 text-white p-2 rounded-2xl"
+                className="bg-blue-600 group-hover:scale-105 text-white p-2 rounded-2xl"
               />
             </div>
             <div className="flex flex-col  ">
@@ -64,7 +64,7 @@ const Chatus = () => {
               </h1>
               <Link to="/contact#gotocontact">
                 {" "}
-                <button className="bg-[#D4A] hover:bg-[#dd1d9d] text-white rounded-md py-2 px-2 w-full transition-all duration-200 font-medium">
+                <button className="bg-blue-600 hover:bg-blue-700 text-white rounded-md py-2 px-2 w-full transition-all duration-200 font-medium">
                   Contact Us
                 </button>
               </Link>

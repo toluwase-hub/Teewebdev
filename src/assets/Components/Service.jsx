@@ -26,14 +26,14 @@ const Service = () => {
 
       <div className="contains py-5 relative">
         <div className="mt-6 contains lg:py-6 py-5">
-          <h1 className="text-center font-bold text-[#D4A] text-xl lg:text-2xl mb-2">
+          <h1 className="text-center font-bold text-blue-600 text-xl lg:text-2xl mb-2">
             WHAT WE DO
           </h1>
           <div className="flex flex-col  items-center gap-6">
             <h1 className="text-2xl lg:text-4xl font-bold text-white text-center">
               Tee Website Dev Services
             </h1>
-            <div className="border-t-3  border-[#D4A] w-20 "></div>
+            <div className="border-t-3  border-blue-600 w-20 "></div>
           </div>
         </div>
 

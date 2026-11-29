@@ -28,25 +28,25 @@ const Frontendservice = () => {
 
   return (
     <div className="contains py-15 ">
-      <h1 className="text-center font-bold text-[#D4A] text-xl lg:text-2xl mb-2">
+      <h1 className="text-center font-bold text-blue-600 text-xl lg:text-2xl mb-2">
         TEE WEBSITE DEV PRICING
       </h1>
       <div className="flex flex-col  items-center gap-6">
         <h1 className="text-2xl lg:text-4xl font-bold text-black/80 text-center">
           Our Website Development Pricing Packages
         </h1>
-        <div className="border-t-3  border-[#D4A] w-20 "></div>
+        <div className="border-t-3  border-blue-600 w-20 "></div>
       </div>
       <div className="flex  gap-2 items-center justify-center py-10">
         <div className="transition-all duration-500 border border-black/10 px-1 py-1 flex  gap-1 items-center justify-center rounded-2xl">
           <button
-            className={`transition-all duration-100 px-2 py-1 rounded-xl  ${currency === "NGN" ? "bg-[#D4A] text-white font-bold" : "bg-white font-semibold"}`}
+            className={`transition-all duration-100 px-2 py-1 rounded-xl  ${currency === "NGN" ? "bg-blue-600 text-white font-bold" : "bg-white font-semibold"}`}
             onClick={() => setCurrency("NGN")}
           >
             NGN (#)
           </button>
           <button
-            className={`transition-all duration-100 px-2 py-1 rounded-xl ${currency !== "NGN" ? "bg-[#D4A] text-white font-bold" : "bg-white font-semibold"}`}
+            className={`transition-all duration-100 px-2 py-1 rounded-xl ${currency !== "NGN" ? "bg-blue-600 text-white font-bold" : "bg-white font-semibold"}`}
             onClick={() => setCurrency("USD")}
           >
             USD ($)
@@ -56,7 +56,7 @@ const Frontendservice = () => {
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
         <div>
-          <div className="rounded-2xl border border-[#D4A] flex flex-col pb-5  hover:bg-black/3 ">
+          <div className="rounded-2xl border border-blue-600 flex flex-col pb-5  hover:bg-black/3 ">
             <div className="bg-black text-white py-4 px-4 rounded-t-2xl flex flex-col gap-3">
               <div className="text-2xl font-bold">
                 CORPORATE{" "}
@@ -74,19 +74,19 @@ const Frontendservice = () => {
 
             <div className="flex flex-col gap-3 px-4 py-5">
               <div>
-                <span className="text-[#D4A]">✓</span> Domain & Hosting(1 year)
+                <span className="text-blue-600">✓</span> Domain & Hosting(1 year)
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> Business Emails
+                <span className="text-blue-600">✓</span> Business Emails
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> Logo Design
+                <span className="text-blue-600">✓</span> Logo Design
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> On Page SEO
+                <span className="text-blue-600">✓</span> On Page SEO
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> Up to 5 Pages
+                <span className="text-blue-600">✓</span> Up to 5 Pages
               </div>
             </div>
             <a href={corporatewhatsappurl}>
@@ -97,9 +97,9 @@ const Frontendservice = () => {
           </div>
         </div>
         <div>
-          <div className="rounded-2xl border border-[#D4A] flex flex-col pb-5 hover:bg-[#fdeff9]  ">
-            <div className="bg-[#D4A] text-white py-4 px-4 rounded-t-2xl flex flex-col gap-3 relative">
-              <span className="bg-[#6B21AB] font-bold px-2 rounded-3xl absolute right-4 top-1">
+          <div className="rounded-2xl border border-blue-600 flex flex-col pb-5 hover:bg-blue-50  ">
+            <div className="bg-blue-600 text-white py-4 px-4 rounded-t-2xl flex flex-col gap-3 relative">
+              <span className="bg-green-500 font-bold px-2 rounded-3xl absolute right-4 top-1">
                 Top Pick
               </span>
               <div className="text-2xl font-bold">
@@ -119,33 +119,33 @@ const Frontendservice = () => {
 
             <div className="flex flex-col gap-3 px-4 py-5">
               <div>
-                <span className="text-[#D4A]">✓</span> Domain & Hosting(1 year)
+                <span className="text-blue-600">✓</span> Domain & Hosting(1 year)
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> Business Emails
+                <span className="text-blue-600">✓</span> Business Emails
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> Logo Design
+                <span className="text-blue-600">✓</span> Logo Design
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> On Page SEO
+                <span className="text-blue-600">✓</span> On Page SEO
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> Up to 100 Products
+                <span className="text-blue-600">✓</span> Up to 100 Products
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> Payment Gateway
+                <span className="text-blue-600">✓</span> Payment Gateway
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> 1 Month Support
+                <span className="text-blue-600">✓</span> 1 Month Support
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> Analytics Integration
+                <span className="text-blue-600">✓</span> Analytics Integration
               </div>
             </div>
 
             <a href={e_commercewhatsappurl}>
-              <button className="bg-[#D4A] w-[93%] text-white font-bold py-3 rounded-xl mx-4 hover:scale-101 transition-all ">
+              <button className="bg-blue-600 w-[93%] text-white font-bold py-3 rounded-xl mx-4 hover:scale-101 transition-all ">
                 Order Now
               </button>
             </a>
@@ -153,7 +153,7 @@ const Frontendservice = () => {
         </div>
 
         <div>
-          <div className="rounded-2xl border border-[#D4A] flex flex-col pb-5 hover:bg-black/3  ">
+          <div className="rounded-2xl border border-blue-600 flex flex-col pb-5 hover:bg-black/3  ">
             <div className="bg-black text-white py-4 px-4 rounded-t-2xl flex flex-col gap-3">
               <div className="text-2xl font-bold">CUSTOM</div>
               <div className="font-bold text-4xl">
@@ -165,29 +165,29 @@ const Frontendservice = () => {
 
             <div className="flex flex-col gap-3 px-4 py-5">
               <div>
-                <span className="text-[#D4A]">✓</span> Domain & Hosting(1 year)
+                <span className="text-blue-600">✓</span> Domain & Hosting(1 year)
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> User & Admin Dashboard
+                <span className="text-blue-600">✓</span> User & Admin Dashboard
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> On Page SEO & Off Page
+                <span className="text-blue-600">✓</span> On Page SEO & Off Page
                 CEO
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> Payment Gateway
+                <span className="text-blue-600">✓</span> Payment Gateway
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> Analytics Integration
+                <span className="text-blue-600">✓</span> Analytics Integration
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> Continuous Support
+                <span className="text-blue-600">✓</span> Continuous Support
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> Content Management
+                <span className="text-blue-600">✓</span> Content Management
               </div>
               <div>
-                <span className="text-[#D4A]">✓</span> Socia Media Integration
+                <span className="text-blue-600">✓</span> Socia Media Integration
               </div>
             </div>
 

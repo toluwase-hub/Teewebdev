@@ -18,13 +18,13 @@ const Skills = () => {
   return (
     <div className='bg-black/10'>
       <div className='py-20 contains'>
-      <h1 className='text-center font-bold text-[#D4A] text-xl lg:text-2xl mb-2 '>
+      <h1 className='text-center font-bold text-blue-600 text-xl lg:text-2xl mb-2 '>
             Our Skills
         </h1>
         <div className='flex flex-col  items-center gap-6 reveal6'>
             <h1 className='text-2xl lg:text-4xl font-bold text-black/80 text-center'> Tee Website Dev Skills</h1>
-            <div className='border-t-3  border-[#D4A] w-20 '></div>
-            <h1 className='text-center'>We are highly proficient in HTML, CSS, Javascript,Bootstrap, Tailwind CSS, React JS.</h1>
+            <div className='border-t-3  border-blue-600 w-20 '></div>
+            <h1 className='text-center'>We are highly proficient in HTML, CSS, Javascript ,Bootstrap, Tailwind CSS, React JS, PHP, Laravel.</h1>
         </div>  
 
 
@@ -56,14 +56,18 @@ const Skills = () => {
             </div>
 
             <div className='flex flex-col justify-center items-center '>
-                  <img src={vitelogo} alt="" className='w-20 h-20 object-cover hover:rotate-y-180 transition-all duration-500'/>
-                  <p className='font-bold py-3'>VITE</p>
-            </div>
-
-
-            <div className='flex flex-col justify-center items-center '>
                   <img src={reactlogo} alt="" className='w-20 h-20 object-contain hover:rotate-y-180 transition-all duration-500'/>
                   <p className='font-bold py-3'>REACT</p>
+            </div>
+
+             <div className='flex flex-col justify-center items-center '>
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" className='w-20 h-20 object-contain hover:rotate-y-180 transition-all duration-500' alt="PHP" width="60" />
+                  <p className='font-bold py-3'>PHP</p>
+            </div>
+
+             <div className='flex flex-col justify-center items-center '>
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" className='w-20 h-20 object-contain hover:rotate-y-180 transition-all duration-500' alt="Laravel" width="60" />
+                  <p className='font-bold py-3'>LARAVEL</p>
             </div>
 
         </div>

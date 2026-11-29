@@ -44,7 +44,7 @@ const Herosection = () => {
             <h1 className="text-7xl font-medium lg:font-bold">
               {" "}
               TEE{" "}
-              <span className="italic text-[#D4A] ">
+              <span className="italic text-blue-600 ">
                 WEBSITE <br />
               </span>
               DEV
@@ -73,7 +73,7 @@ const Herosection = () => {
 
             <div className="flex  gap-5 mt-4 lg:mt-8">
               <a href={mailtolink}>
-                <button className=" p-2 px-4 py-3 rounded-md bg-[#D4A] font-bold ">
+                <button className=" p-2 px-4 py-3 rounded-md bg-blue-600 font-bold ">
                   <span className="flex items-center gap-2">
                     <span>
                       <MdOutlineMail />

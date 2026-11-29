@@ -63,8 +63,8 @@ const Navbar = ({comingSoon}) => {
       {/* Desktop Nav */}
 
       <div className=" border-b-3 border-white/50 w-screen shadow-xl">
-        <nav className="flex items-center contains justify-between  px-1 py-3">
-          <div className="text-[#D4A]">
+        <nav className="flex items-center contains justify-between  px-1 py-1">
+          <div className="text-blue-600">
             <span className="text-">
               {" "}
               <span className="italic text-5xl font-bold">T</span> <span></span>
@@ -79,27 +79,27 @@ const Navbar = ({comingSoon}) => {
             <NavLink
               to="/"
               className={({ isActive }) =>
-                isActive ? "text-[#D4A]" : "text-black/70"
+                isActive ? "text-blue-600" : "text-black/70"
               }
             >
-              <li className={`cursor-pointer hover:text-[#D4A]  `}>Home</li>
+              <li className={`cursor-pointer hover:text-blue-600  `}>Home</li>
             </NavLink>
-            <NavLink
+            {/* <NavLink
               to="/About"
               className={({ isActive }) =>
-                isActive ? "text-[#D4A]" : "text-black/70"
+                isActive ? "text-blue-600" : "text-black/70"
               }
             >
-              <li className=" hover:text-[#D4A]  cursor-pointer  flex items-center gap-2 relative  ">
+              <li className=" hover:text-blue-600  cursor-pointer  flex items-center gap-2 relative  ">
                 {" "}
                 <span className={`flex gap-1 justify-center items-center `}>
                   <span>About Us</span>
                 </span>
               </li>
-            </NavLink>
+            </NavLink> */}
 
-            <li
-              className="hover:text-[#D4A] cursor-pointer  text-black/70  flex items-center  relative gap-2 "
+            {/* <li
+              className="hover:text-blue-600 cursor-pointer  text-black/70  flex items-center  relative gap-2 "
               onMouseOver={() => setService(true)}
               onMouseOut={() => setService(false)}
             >
@@ -124,28 +124,28 @@ const Navbar = ({comingSoon}) => {
                   <NavLink
                     to="/Ourservice"
                     className={({ isActive }) =>
-                      isActive ? "text-[#D4A]" : "text-black/70"
+                      isActive ? "text-blue-600" : "text-black/70"
                     }
                   >
-                    <li className="hover:text-[#D4A]  border-b indent-3 py-2   border-black/20">
+                    <li className="hover:text-blue-600  border-b indent-3 py-2   border-black/20">
                       {" "}
                       FrontEnd Design
                     </li>
                   </NavLink>
 
-                  <li onClick={comingSoon} className="hover:text-[#D4A]  py-2 indent-3 border-t  border-white/40 text-black/70 ">
+                  <li onClick={comingSoon} className="hover:text-blue-600  py-2 indent-3 border-t  border-white/40 text-black/70 ">
                     BackEnd Design
                   </li>
                 </ul>
               </div>
-            </li>
+            </li> */}
             <NavLink
               to="/Contact"
               className={({ isActive }) =>
-                isActive ? "text-[#D4A]" : "text-black/70"
+                isActive ? "text-blue-600" : "text-black/70"
               }
             >
-              <li className="hover:text-[#D4A]  cursor-pointer    flex items-center gap-2">
+              <li className="hover:text-blue-600  cursor-pointer    flex items-center gap-2">
                 {" "}
                 <span className="flex  gap-1 justify-center items-center">
                   <span>Contact Us</span>
@@ -154,7 +154,7 @@ const Navbar = ({comingSoon}) => {
             </NavLink>
           </ul>
 
-          <div className="font-light text-xs text-[#D4A]">{Message}</div>
+          <div className="font-light text-xs text-blue-600">{Message}</div>
 
           {/* Desktop Button */}
 
@@ -162,7 +162,7 @@ const Navbar = ({comingSoon}) => {
             <div className="">
               <Link to="/Ourservice">
                 {" "}
-                <span className="text-[#D4a] hover:text-[#e2149d]">
+                <span className="text-blue-600 hover:text-text-blue-300">
                   <FaCode size={25} className="animate-spin " />
                 </span>
               </Link>
@@ -171,7 +171,7 @@ const Navbar = ({comingSoon}) => {
             {/* Mobile Menu Toggle */}
             <button
               id="showbutton"
-              className="lg:hidden transition-all text-[#D4A] "
+              className="lg:hidden transition-all text-blue-600 "
               onClick={() => setShow(!Show)}
             >
               {Show ? (
@@ -198,25 +198,25 @@ const Navbar = ({comingSoon}) => {
             <NavLink
               to="/"
               className={({ isActive }) =>
-                isActive ? "text-[#D4A] bg-[#f1e3ed] " : "text-black/70"
+                isActive ? "text-blue-600 bg-blue-50  rounded-lg " : "text-black/70"
               }
             >
               <li
-                className=" cursor-pointer hover:text-[#D4A] hover:bg-[#f1e3ed]  px-1 "
+                className=" rounded-lg indent-1 cursor-pointer hover:text-blue-600 hover:bg-blue-50  px-1 "
                 onClick={HandleCloseOnLink}
               >
                 Home
               </li>
             </NavLink>
 
-            <NavLink
+            {/* <NavLink
               to="/About"
               className={({ isActive }) =>
-                isActive ? "text-[#D4A] bg-[#f1e3ed] " : "text-black/70"
+                isActive ? "text-blue-600 bg-[#f1e3ed] " : "text-black/70"
               }
             >
               <li
-                className="hover:text-[#D4A]  cursor-pointer flex items-center gap-2 relative hover:bg-[#f1e3ed] rounded px-1 "
+                className="hover:text-blue-600  cursor-pointer flex items-center gap-2 relative hover:bg-[#f1e3ed] rounded px-1 "
                 onClick={HandleCloseOnLink}
               >
                 {" "}
@@ -224,10 +224,10 @@ const Navbar = ({comingSoon}) => {
                   <span>About Us</span>
                 </span>
               </li>
-            </NavLink>
-            <ClickAwayListener onClickAway={HandleService}>
+            </NavLink> */}
+            {/* <ClickAwayListener onClickAway={HandleService}>
               <li
-                className="hover:text-[#D4A] hover:bg-[#f1e3ed] rounded px-1  cursor-pointer flex flex-col items-start  relative gap-2 "
+                className="hover:text-blue-600 hover:bg-[#f1e3ed] rounded px-1  cursor-pointer flex flex-col items-start  relative gap-2 "
                 onClick={() => setServices(!Services)}
               >
                 <span className="flex gap-1  justify-center items-center  ">
@@ -251,11 +251,11 @@ const Navbar = ({comingSoon}) => {
                     <NavLink
                       to="/Ourservice"
                       className={({ isActive }) =>
-                        isActive ? "text-[#D4A] " : "text-black/70"
+                        isActive ? "text-blue-600 " : "text-black/70"
                       }
                     >
                       <li
-                        className="hover:text-[#D4A]  border-b indent-3 py-2   border-black/20"
+                        className="hover:text-blue-600  border-b indent-3 py-2   border-black/20"
                         onClick={HandleCloseOnLink}
                       >
                         {" "}
@@ -264,7 +264,7 @@ const Navbar = ({comingSoon}) => {
                     </NavLink>
 
                     <li
-                      className="hover:text-[#D4A]  py-2 indent-3 border-t  border-white/40 text-black/70 "
+                      className="hover:text-blue-600  py-2 indent-3 border-t  border-white/40 text-black/70 "
                       onClick={comingSoon}
                     >
                       BackEnd Design
@@ -272,15 +272,15 @@ const Navbar = ({comingSoon}) => {
                   </ul>
                 </div>
               </li>
-            </ClickAwayListener>
+            </ClickAwayListener> */}
             <NavLink
               to="/Contact"
               className={({ isActive }) =>
-                isActive ? "text-[#D4A] bg-[#f1e3ed] " : "text-black/70"
+                isActive ? "text-blue-600 bg-blue-50  rounded-lg " : "text-black/70"
               }
             >
               <li
-                className="hover:text-[#D4A] hover:bg-[#f1e3ed] rounded px-1  cursor-pointer flex items-center gap-2"
+                className=" rounded-lg indent-1 hover:text-blue-600 hover:bg-blue-50  px-1  cursor-pointer flex items-center gap-2"
                 onClick={HandleCloseOnLink}
               >
                 {" "}

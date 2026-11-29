@@ -41,10 +41,10 @@ const Aboutusaboutsec = () => {
 
             <div className='reveal11'>
                 <p className=''>
-                   <span>📌</span> <span>My name is <span className='font-bold text-[#D4A] underline'>Olaniyi Toluwase</span>, a passionate Frontend Developer with over one year of hands-on experience in the tech industry. I specialize in creating visually appealing, responsive, and user-friendly web interfaces that deliver seamless user experiences. My journey into web development has been driven by curiosity, creativity, and a strong desire to build products that make an impact.</span>
+                   <span>📌</span> <span>My name is <span className='font-bold text-[#D4A] underline'>Olaniyi Toluwase</span>, a passionate Fullstack Developer with over one year of hands-on experience in the tech industry. I specialize in creating visually appealing, responsive, and user-friendly web interfaces that deliver seamless user experiences. My journey into web development has been driven by curiosity, creativity, and a strong desire to build products that make an impact.</span>
                 </p> <br />
                 <p>
-                   📌 Over the past year, I have developed a solid foundation in core web technologies including HTML, CSS, and JavaScript. I focus on writing clean, maintainable code while ensuring that websites are accessible, performant, and optimized across all devices and browsers. Attention to detail and consistency are key principles in my development process.
+                   📌 Over the past year, I have developed a solid foundation in core web technologies including HTML, CSS, JavaScript, PHP, Laravel. I focus on writing clean, maintainable code while ensuring that websites are accessible, performant, and optimized across all devices and browsers. Attention to detail and consistency are key principles in my development process.
                 </p> <br />
                 <p>
                    📌 I am experienced in using modern styling frameworks such as Bootstrap and Tailwind CSS, which allow me to efficiently design responsive layouts while maintaining flexibility and customization. These tools help me bring designs to life quickly without compromising on quality or performance.
@@ -53,7 +53,7 @@ const Aboutusaboutsec = () => {
                    📌 In addition, I work with React.js to build dynamic, component-based user interfaces. I enjoy breaking down complex problems into reusable components and continuously improving my skills by learning best practices in modern frontend development. React has enabled me to create scalable and interactive web applications that enhance user engagement.
                 </p> <br />
                 <p>
-                   📌 As a frontend developer, I am committed to continuous learning and growth in the ever-evolving tech space. I enjoy collaborating with others, exploring new technologies, and refining my craft with every project. My goal is to create meaningful digital experiences while growing into a highly skilled and impactful web developer.
+                   📌 As a Fullstack developer, I am committed to continuous learning and growth in the ever-evolving tech space. I enjoy collaborating with others, exploring new technologies, and refining my craft with every project. My goal is to create meaningful digital experiences while growing into a highly skilled and impactful web developer.
                 </p>
             </div>
             <div className='reveal12'>

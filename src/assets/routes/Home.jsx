@@ -8,6 +8,7 @@ import Service from '../Components/Service'
 import AskedQuestion from '../Components/AskedQuestion'
 import Chatus from '../Components/Chatus'
 import Loading from '../Components/Loading'
+import Frontendservice from '../Components/Frontendservice'
 
 const Home = () => {
   return (
@@ -19,6 +20,7 @@ const Home = () => {
     <Mission />
     <Skills />
     <Service />
+    <Frontendservice />
     <AskedQuestion />
     <Chatus />
     </>

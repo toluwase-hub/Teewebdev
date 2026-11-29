@@ -40,8 +40,8 @@ function App() {
        
         <Routes>
           <Route path='/' exact element={<Home />} />
-          <Route path='/About' element={<About />} />
-          <Route path='/Ourservice' element={<Ourservice comingSoon={comingSoon} />}  />
+          {/* <Route path='/About' element={<About />} /> */}
+          {/* <Route path='/Ourservice' element={<Ourservice comingSoon={comingSoon} />}  /> */}
           <Route path='/Contact' element={<Contact />} />
     
         </Routes>

@@ -36,7 +36,7 @@ const Backtotop = () => {
         <div className=" transition-all duration-300">
           <button
             onClick={Top}
-            className="fixed bottom-5 text-3xl right-2  text-white bg-[#D4A]  py-3 px-3 rounded-full shadow-lg "
+            className="fixed bottom-5 text-3xl right-2  text-white bg-blue-600  py-3 px-3 rounded-full shadow-lg "
           >
             <FaArrowUp size={20} />
           </button>

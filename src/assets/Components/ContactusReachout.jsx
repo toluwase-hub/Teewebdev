@@ -7,6 +7,7 @@ import { FiPhoneCall } from "react-icons/fi";
 import ScrollReveal from "scrollreveal";
 import { QRCodeSVG } from "qrcode.react";
 import { useReactToPrint } from "react-to-print";
+import SendMessage from "./SendMessage";
 
 const ContactusReachout = () => {
   useEffect(() => {
@@ -92,11 +93,11 @@ const ContactusReachout = () => {
   });
   return (
     <div className="contains py-10  ">
-      <h1 className="text-center font-bold text-[#D4A] text-xl lg:text-2xl mb-2 ">
+      <h1 className="text-center font-bold text-blue-600 text-xl lg:text-2xl mb-2 ">
         Reach Out
       </h1>
       <div className="flex flex-col  items-center gap-6">
-        <div className="border-t-3 mt-3  border-[#D4A] w-20 "></div>
+        <div className="border-t-3 mt-3  border-blue-600 w-20 "></div>
         <h1 className="reveal14 text-xl lg:text-xl font-light text-black/80 text-center">
           Tee Website is committed to delivering reliable and innovative digital
           solutions tailored to your needs. located in Oyo,Oyo State,Nigeria. We
@@ -118,43 +119,43 @@ const ContactusReachout = () => {
             referrerPolicy="no-referrer-when-downgrade"
           />
         </div>
-        <div className="shadow-xl/20 grid  lg:grid-cols-2 md:grid-cols-2 grid-cols-1 gap-4 py-20 px-5">
+        <div className="shadow-xl grid  lg:grid-cols-2 md:grid-cols-2 grid-cols-1 gap-4 py-20 px-5">
           <div className="flex flex-col gap-4  py-5  ">
             <div className="px-3">
               <FaHome size={40} />
               <h1 className="font-bold text-2xl">Contact information</h1>
             </div>
             <div className="flex items-center gap-2  group   rounded-3xl ">
-              <div className="group-hover:text-[#D4A] transition-all duration-200">
+              <div className="group-hover:text-blue-600 transition-all duration-200">
                 <FaHome size={30} />
               </div>
               <div className="reveal15">
                 <h1 className="font-bold">Address</h1>
-                <p className="hover:text-[#D4A] transition-all duration-200 hover:underline">
+                <p className="hover:text-blue-600 transition-all duration-200 hover:underline">
                   Sabo Area Oyo,Oyo State Nigeria.
                 </p>
               </div>
             </div>
 
             <div className="flex items-center gap-2  group  rounded-3xl">
-              <div className="group-hover:text-[#D4A] transition-all duration-200">
+              <div className="group-hover:text-blue-600 transition-all duration-200">
                 <MdOutlineMail size={30} />
               </div>
               <div className="reveal15">
                 <h1 className="font-bold">Email</h1>
-                <p className="hover:text-[#D4A] transition-all duration-200 ">
+                <p className="hover:text-blue-600 transition-all duration-200 ">
                   Olaniyitoluwase799@gmail.com
                 </p>
               </div>
             </div>
 
             <div className="flex items-center gap-2  group   rounded-3xl">
-              <div className="group-hover:text-[#D4A] transition-all duration-200">
+              <div className="group-hover:text-blue-600 transition-all duration-200">
                 <FiPhoneCall size={30} />
               </div>
               <div className="reveal15">
                 <h1 className="font-bold">Phone</h1>
-                <p className="hover:text-[#D4A] transition-all duration-200">
+                <p className="hover:text-blue-600 transition-all duration-200">
                   09043933210
                 </p>
               </div>
@@ -162,22 +163,22 @@ const ContactusReachout = () => {
 
             <div className="reveal18 flex flex-col lg:flex-row md:flex-row gap-2">
               <div className="">
-                <h1 className="font-small pb-2">
-                  Scan for Easy Accessibility on other devices
+                <h1 className="font-small pb-2 font-bold">
+                  Scan for Easy Accessibility on other devices.
                 </h1>
                 <div ref={componentRef} className="print-area">
                   <QRCodeSVG value={webSiteQRcode} side={256} />
                 </div>
                 <button
                   onClick={handlePrint}
-                  className=" hover:bg-green-300 bg-green-200  border border-green-600  rounded-md  transition-all duration-200 px-2 my-2 font-bold"
+                  className=" hover:bg-blue-700 bg-blue-600 text-white  border border-blue-600  rounded-md  transition-all duration-200 px-2 my-2 text-sm "
                 >
                   Save
                 </button>
               </div>
 
               <div className="">
-                <h1 className="font-small pb-2">Scan To Chat us on Whatsapp</h1>
+                <h1 className="font-small pb-2 font-bold">Scan To Chat us on Whatsapp</h1>
                 <div ref={componentRef} className="print-area">
                   <QRCodeSVG value={WhatsappQRcode} side={256} />
                 </div>
@@ -187,11 +188,11 @@ const ContactusReachout = () => {
 
           <div className="flex flex-col gap-5 justify-around">
             <div>
-              <div className="reveal16 flex gap-4  group hover:bg-[#f5e0ee] border border-[#D4A]   transition-all duration-300 py-10 px-5 rounded-3xl items-center">
+              <div className="reveal16 flex gap-4  group hover:bg-blue-50 border border-blue-600   transition-all duration-300 py-10 px-5 rounded-3xl items-center">
                 <div>
                   <MdOutlineMail
                     size={60}
-                    className="bg-[#D4A] group-hover:scale-105 text-white p-2 rounded-2xl"
+                    className="bg-blue-600 group-hover:scale-105 text-white p-2 rounded-2xl"
                   />
                 </div>
                 <div className="flex flex-col  ">
@@ -201,7 +202,7 @@ const ContactusReachout = () => {
                   </h1>
                   <a href={mailtolink}>
                     {" "}
-                    <button className="bg-[#D4A] hover:bg-[#dd1d9d] text-white rounded-md py-2 px-2 w-full transition-all duration-200 font-medium">
+                    <button className="bg-blue-600 hover:bg-blue-700 text-white rounded-md py-2 px-2 w-full transition-all duration-200 font-medium">
                       Email Us
                     </button>
                   </a>
@@ -235,7 +236,12 @@ const ContactusReachout = () => {
           </div>
         </div>
       </div>
+
+      <div>
+        <SendMessage />
+      </div>
     </div>
+    
   );
 };
 

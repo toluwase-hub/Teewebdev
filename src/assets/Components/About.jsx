@@ -40,14 +40,14 @@ const About = () => {
 
   return (
     <div className="mt-6 contains lg:py-15 py-5 ">
-      <h1 className="text-center font-bold text-[#D4A] text-xl lg:text-2xl mb-2">
+      <h1 className="text-center font-bold text-blue-600 text-xl lg:text-2xl mb-2">
         About us
       </h1>
       <div className="flex flex-col  items-center gap-6">
         <h1 className="text-2xl lg:text-4xl font-bold text-black/80 text-center">
           About Tee Website Dev
         </h1>
-        <div className="border-t-3  border-[#D4A] w-20 "></div>
+        <div className="border-t-3  border-blue-600 w-20 "></div>
       </div>
 
       <div className="flex flex-col lg:flex-row gap-15 mt-15">
@@ -62,7 +62,7 @@ const About = () => {
         <div className="reveal1">
           <div>
             <h1 className="text-2xl font-medium pb-5">
-              Frontend & Backend Web Developer.
+              A Fullstack Web Developer.
             </h1>
 
             <h1 className="pb-5 italic text-justify">
@@ -144,7 +144,7 @@ const About = () => {
           <div>
             <h1 className="text-justify py-6">
               We are a passionate development team led by{" "}
-              <span className="font-bold text-[#D4A] underline">
+              <span className="font-bold text-blue-600 underline">
                 Olaniyi Toluwase
               </span>{" "}
               , focused on building modern, reliable, and user-centered digital
