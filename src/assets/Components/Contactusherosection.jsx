@@ -38,12 +38,12 @@ const Contactusherosection = () => {
     <>
     <div id="gotocontact" className='relative   '> 
 
-    <img src="/images/mainheroback.jpg" className=' w-screen h-140 lg:h-170 object-cover' alt="" />
+    <img src="/images/fixedbackgroundpics.jpg" className=' w-screen h-screen object-cover' alt="" />
    
-     <div className="absolute inset-0 bg-black/80"></div>
+     <div className="absolute inset-0 bg-linear-to-r/hsl from-black to-blue-100/50"></div>
       <div className="contains absolute inset-0   items-center   flex justify-between    gap-20 text-white leading-relaxed">
             <div className='mt-8 reveal'>
-            <h1 className='text-6xl font-medium lg:text-7xl lg:font-bold' >CONTACT TEE  <span className='italic text-blue-600 '>WEBSITE <br /></span> DEV </h1>
+            <h1 className='text-6xl font-medium lg:text-7xl lg:font-bold' >CONTACT TEE  <span className='italic text-blue-600 font-extrabold '>WEBSITE <br /></span> DEV </h1>
             <h5 className='text-xl lg:text-2xl py-3'>
               <TextType
                 text={[
