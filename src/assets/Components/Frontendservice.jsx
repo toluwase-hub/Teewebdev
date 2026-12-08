@@ -33,7 +33,7 @@ const Frontendservice = () => {
       </h1>
       <div className="flex flex-col  items-center gap-6">
         <h1 className="text-2xl lg:text-4xl font-bold text-black/80 text-center">
-          Our Website Development Pricing Packages
+        Website Development Pricing Packages
         </h1>
         <div className="border-t-3  border-blue-600 w-20 "></div>
       </div>

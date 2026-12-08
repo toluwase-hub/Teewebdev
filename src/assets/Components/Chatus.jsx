@@ -34,7 +34,7 @@ const Chatus = () => {
   return (
     <div className="contains py-10 ">
       <h1 className="text-center font-bold text-blue-600 text-xl lg:text-2xl mb-2">
-        Contact Us
+        Contact
       </h1>
       <div className="flex flex-col  items-center gap-6 reveal9">
         <h1 className="text-2xl lg:text-4xl font-bold text-black/80 text-center">
@@ -45,7 +45,7 @@ const Chatus = () => {
 
       <div className="py-10">
         <h1 className="text-center text-lg pb-10 reveal9">
-          Have any questions or need assistance? Get in touch with us and we'll
+          Have any questions or need assistance? Get in touch and we'll
           be happy to help you out.
         </h1>
 
@@ -58,9 +58,9 @@ const Chatus = () => {
               />
             </div>
             <div className="flex flex-col  ">
-              <h1 className="font-medium text-xl">Get in touch with us</h1>
+              <h1 className="font-medium text-xl">Get in touch</h1>
               <h1 className="mb-4">
-                Can't find what you'er looking for? contact us
+                Can't find what you'er looking for? contact me
               </h1>
               <Link to="/contact#gotocontact">
                 {" "}
@@ -80,10 +80,10 @@ const Chatus = () => {
             </div>
             <div className="flex flex-col  ">
               <h1 className="font-medium text-xl">
-                Chat a live agent on Whatsapp
+                Chat live on Whatsapp
               </h1>
               <h1 className="mb-4">
-                for relay service, please send us a direct message.
+                for relay service, please send a direct message.
               </h1>
               <a href={whatsappurl}>
                 <button className="bg-green-600 hover:bg-green-700 text-white rounded-md py-2 transition-all w-full duration-200 font-medium">

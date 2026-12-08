@@ -33,7 +33,7 @@ const Mission = () => {
             <div className="text-white transition-all duration-300 group-hover:scale-110 bg-blue-600 py-2 px-2 rounded-2xl ">
               <PiUserFocus size={50} />
             </div>
-            <h1 className="text-3xl font-bold text-black/90 ">Our Mission</h1>
+            <h1 className="text-3xl font-bold text-black/90 ">Mission</h1>
             <div className="flex gap-3">
               <h1>📌</h1>
               <h1 className="">
@@ -57,7 +57,7 @@ const Mission = () => {
             <div className="text-white bg-green-500 py-2 px-2 rounded-2xl transition-all duration-300 group-hover:scale-110">
               <MdVisibility size={50} />
             </div>
-            <h1 className="text-3xl font-bold text-black/90 ">Our Vision</h1>
+            <h1 className="text-3xl font-bold text-black/90 ">Vision</h1>
             <div className="flex gap-3">
               <h1>📌</h1>
               <h1>

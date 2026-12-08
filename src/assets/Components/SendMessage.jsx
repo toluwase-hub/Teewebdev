@@ -8,7 +8,7 @@ const SendMessage = () => {
     <div className="shadow-xl px-4 py-5">
       <div>
         <div className="flex flex-col gap-1 py-5">
-          <h1 className="text-2xl font-bold">Send us a message</h1>
+          <h1 className="text-2xl font-bold">Send a message</h1>
           <p>Have questions or need support we'er here to help you</p>
         </div>
         <form className="flex flex-col gap-3" onSubmit={handleSubmit}>

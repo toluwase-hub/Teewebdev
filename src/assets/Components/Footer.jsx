@@ -50,8 +50,8 @@ const Footer = () => {
         <div>
             <ul className='flex flex-col gap-1'>
                <Link to="/" ><li className='hover:underline hover:text-blue-600 '>Home</li></Link>
-               <Link to="/About"><li  className='hover:underline hover:text-blue-600 '>About</li></Link>  
-               <Link to="/Ourservice"><li className='hover:underline hover:text-blue-600 '>Services</li></Link> 
+               {/* <Link to="/About"><li  className='hover:underline hover:text-blue-600 '>About</li></Link>  
+               <Link to="/Ourservice"><li className='hover:underline hover:text-blue-600 '>Services</li></Link>  */}
                 <Link to="/Contact"><li className='hover:underline hover:text-blue-600 '>Contact</li></Link>
 
             </ul>
@@ -86,7 +86,7 @@ const Footer = () => {
 
         <div>
             <ul className='flex flex-col gap-1'>
-                <li className='hover:underline hover:text-blue-600 '>GitHub</li>
+                <li className='hover:underline hover:text-blue-600 '><a href="https://github.com/toluwase-hub" target="_blank" rel='noreferrer'>GitHub</a></li>
                 <li className='hover:underline hover:text-blue-600 '>Dribble</li>
                 <li className='hover:underline hover:text-blue-600 '>CodePen</li>
                 <li className='hover:underline hover:text-blue-600 '>LinkeDin</li>

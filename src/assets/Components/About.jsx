@@ -41,7 +41,7 @@ const About = () => {
   return (
     <div className="mt-6 contains lg:py-15 py-5 ">
       <h1 className="text-center font-bold text-blue-600 text-xl lg:text-2xl mb-2">
-        About us
+        About
       </h1>
       <div className="flex flex-col  items-center gap-6">
         <h1 className="text-2xl lg:text-4xl font-bold text-black/80 text-center">
@@ -66,9 +66,7 @@ const About = () => {
             </h1>
 
             <h1 className="pb-5 italic text-justify">
-              Our expertise spans frontend development, where we craft clean,
-              responsive, and intuitive interfaces using modern web
-              technologies.
+              My work spans both frontend and backend development, from creating responsive, and intuitive interfaces people can interact with to building APIs,managing data and connecting the different parts of an application where we craft clean.
             </h1>
           </div>
 

@@ -78,8 +78,8 @@ const ContactusReachout = () => {
 
   const mailtolink = `mailto:${emailaddress}?subject=${subject}`;
 
-  const mapScr =
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d21102.40911188384!2d3.9293313745843874!3d7.8703152080085745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10375a36c601e8f9%3A0x26214050b9cc80b5!2sSabo%2C%20Oyo!5e0!3m2!1sen!2sng!4v1769533512849!5m2!1sen!2sng";
+  // const mapScr =
+  //   "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d21102.40911188384!2d3.9293313745843874!3d7.8703152080085745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10375a36c601e8f9%3A0x26214050b9cc80b5!2sSabo%2C%20Oyo!5e0!3m2!1sen!2sng!4v1769533512849!5m2!1sen!2sng";
 
   const webSiteQRcode = "https://teewebdev.vercel.app/";
 
@@ -99,15 +99,14 @@ const ContactusReachout = () => {
       <div className="flex flex-col  items-center gap-6">
         <div className="border-t-3 mt-3  border-blue-600 w-20 "></div>
         <h1 className="reveal14 text-xl lg:text-xl font-light text-black/80 text-center">
-          Tee Website is committed to delivering reliable and innovative digital
-          solutions tailored to your needs. located in Oyo,Oyo State,Nigeria. We
-          are available 24/7 providing professional support and Quality service
-          you can trust.
+          Tee Website dev is committed to delivering reliable and innovative
+          digital solutions tailored to your needs. We are available 24/7
+          providing professional support and Quality service you can trust.
         </h1>
       </div>
 
       <div className="py-5 pt-10">
-        <div className="reveal14">
+        {/* <div className="reveal14">
           <iframe
             className="rounded-lg"
             src={mapScr}
@@ -118,7 +117,7 @@ const ContactusReachout = () => {
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
           />
-        </div>
+        </div> */}
         <div className="shadow-xl grid  lg:grid-cols-2 md:grid-cols-2 grid-cols-1 gap-4 py-20 px-5">
           <div className="flex flex-col gap-4  py-5  ">
             <div className="px-3">
@@ -178,7 +177,9 @@ const ContactusReachout = () => {
               </div>
 
               <div className="">
-                <h1 className="font-small pb-2 font-bold">Scan To Chat us on Whatsapp</h1>
+                <h1 className="font-small pb-2 font-bold">
+                  Scan To Chat us on Whatsapp
+                </h1>
                 <div ref={componentRef} className="print-area">
                   <QRCodeSVG value={WhatsappQRcode} side={256} />
                 </div>
@@ -198,7 +199,7 @@ const ContactusReachout = () => {
                 <div className="flex flex-col  ">
                   <h1 className="font-medium text-xl">Send us An Email</h1>
                   <h1 className="mb-4">
-                    Can't find what you'er looking for? contact us
+                    Can't find what you'er looking for? contact
                   </h1>
                   <a href={mailtolink}>
                     {" "}
@@ -220,10 +221,10 @@ const ContactusReachout = () => {
                 </div>
                 <div className="flex flex-col  ">
                   <h1 className="font-medium text-xl">
-                    Chat a live agent on Whatsapp
+                    Chat a live on Whatsapp
                   </h1>
                   <h1 className="mb-4">
-                    for relay service, please send us a direct message.
+                    for relay service, please send a direct message.
                   </h1>
                   <a href={whatsappurl}>
                     <button className="bg-green-600 hover:bg-green-700 text-white rounded-md py-2 transition-all w-full duration-200 font-medium">
@@ -241,7 +242,6 @@ const ContactusReachout = () => {
         <SendMessage />
       </div>
     </div>
-    
   );
 };
 

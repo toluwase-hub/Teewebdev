@@ -27,7 +27,7 @@ const Service = () => {
       <div className="contains py-5 relative">
         <div className="mt-6 contains lg:py-6 py-5">
           <h1 className="text-center font-bold text-blue-600 text-xl lg:text-2xl mb-2">
-            WHAT WE DO
+            WHAT I DO
           </h1>
           <div className="flex flex-col  items-center gap-6">
             <h1 className="text-2xl lg:text-4xl font-bold text-white text-center">
@@ -49,7 +49,7 @@ const Service = () => {
                 </h1>
               </div>
               <div>
-                <h1 className="text-white/90 reveal7">
+                <h1 className="text-white/90 text-justify reveal7">
                   I specialize in building modern, responsive user interfaces
                   that bring ideas to life on the web. My focus is on creating
                   visually appealing layouts that not only look great but also
@@ -70,7 +70,7 @@ const Service = () => {
                 </h1>
               </div>
               <div>
-                <h1 className="text-white/90 reveal7">
+                <h1 className="text-white/90 text-justify reveal7">
                   I develop clean, maintainable frontend code using modern
                   technologies and best practices. By writing well-structured
                   and scalable code, I ensure that your website is fast,
@@ -91,7 +91,7 @@ const Service = () => {
                 </h1>
               </div>
               <div>
-                <h1 className="text-white/90 reveal7">
+                <h1 className="text-white/90 text-justify reveal7">
                   Responsive design is at the core of my work. I make sure your
                   website looks and functions perfectly on all screen sizes—from
                   mobile devices to large desktop displays. This approach
@@ -112,7 +112,7 @@ const Service = () => {
                 </h1>
               </div>
               <div>
-                <h1 className="text-white/90 reveal7">
+                <h1 className="text-white/90 text-justify reveal7">
                   I place a strong emphasis on user experience (UX) and
                   interaction design. Smooth animations, thoughtful transitions,
                   and clear navigation help guide users naturally through your
@@ -133,7 +133,7 @@ const Service = () => {
                 </h1>
               </div>
               <div>
-                <h1 className="text-white/90 reveal7">
+                <h1 className="text-white/90 text-justify reveal7">
                   Collaboration and communication are essential parts of my
                   workflow. I work closely with designers, backend developers,
                   or clients to turn concepts into fully functional interfaces.
@@ -153,7 +153,7 @@ const Service = () => {
                 </h1>
               </div>
               <div>
-                <h1 className="text-white/90 reveal7">
+                <h1 className="text-white/90 text-justify reveal7">
                   Above all, I am committed to delivering high-quality results
                   that add real value. I take pride in meeting deadlines, paying
                   attention to detail, and continuously improving my skills to

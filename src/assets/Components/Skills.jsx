@@ -19,10 +19,10 @@ const Skills = () => {
     <div className='bg-black/10'>
       <div className='py-20 contains'>
       <h1 className='text-center font-bold text-blue-600 text-xl lg:text-2xl mb-2 '>
-            Our Skills
+            Skills
         </h1>
         <div className='flex flex-col  items-center gap-6 reveal6'>
-            <h1 className='text-2xl lg:text-4xl font-bold text-black/80 text-center'> Tee Website Dev Skills</h1>
+            <h1 className='text-2xl lg:text-4xl font-bold text-black/80 text-center'> Technologies I Work With</h1>
             <div className='border-t-3  border-blue-600 w-20 '></div>
             <h1 className='text-center'>We are highly proficient in HTML, CSS, Javascript ,Bootstrap, Tailwind CSS, React JS, PHP, Laravel.</h1>
         </div>  

@@ -77,9 +77,11 @@ const Contactusherosection = () => {
                         </a>
                 </div>
             </div>
-            <div className='hidden lg:flex animate-pulse'>
+            {/* <div className='hidden relative lg:flex animate-pulse'>
+               <div className="w-6 h-6 bg-red-600 rounded-full  absolute -right-1 -top-1"></div>
+            <div className="w-6 h-6 bg-blue-600 rounded-full  absolute -left-1 -bottom-1"></div>
                 <img src="/images/subheropic.jpg" className='w-150 h-80 rounded-2xl object-cover' alt="" />
-            </div>
+            </div> */}
       </div>
       </div>
     </>

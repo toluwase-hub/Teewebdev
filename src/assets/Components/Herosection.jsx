@@ -31,16 +31,15 @@ const Herosection = () => {
 
   return (
     <>
-      <div id="Home" className="relative   ">
+      <div id="Home" className="relative ">
         <img
           src="/images/fixedbackgroundpics.jpg"
           className=" w-screen h-screen  object-cover"
           alt=""
         />
-
         <div className="absolute inset-0 bg-linear-to-r/hsl from-black to-blue-100/50"></div>
-        <div className="contains absolute inset-0   items-center   flex justify-between    gap-20 text-white leading-relaxed">
-          <div className="mt-8 reveal">
+        <div className="contains absolute inset-0   items-center   flex justify-between gap-20 text-white leading-relaxed">
+          <div className="mt-8 reveal lg:w-[80%]">
             <h1 className="text-7xl font-medium lg:font-bold">
               {" "}
               TEE{" "}
@@ -52,7 +51,7 @@ const Herosection = () => {
             <h5 className="text-xl lg:text-2xl py-3">
               <TextType
                 text={[
-                  "We Are The Best let Handle Your Website Design and, development For You.",
+                  "I Build things for the web, from the interface to the backend",
                 ]}
                 typingSpeed={155}
                 pauseDuration={1500}
@@ -70,7 +69,9 @@ const Herosection = () => {
               />
               {/* We Are The Best <span>let Handle Your </span> <span className='font-bold'>Website</span> Design and, development For You. */}
             </h5>
-
+              <div className="">
+                <h6>I'm a full-Stack Website Developer who enjoys building web applications and understanding how all the pieces work together, from the interface people interact with to the systems runing behind them.</h6>
+              </div>
             <div className="flex  gap-5 mt-4 lg:mt-8">
               <a href={mailtolink}>
                 <button className=" p-2 px-4 py-3 rounded-md bg-blue-600 font-bold ">
@@ -94,13 +95,15 @@ const Herosection = () => {
               </a>
             </div>
           </div>
-          <div className="hidden lg:flex animate-pulse">
+          {/* <div className="relative hidden lg:flex animate-pulse ">
+            <div className="w-6 h-6 bg-red-600 rounded-full  absolute -right-1 -top-1"></div>
+            <div className="w-6 h-6 bg-blue-600 rounded-full  absolute -left-1 -bottom-1"></div>
             <img
-              src="/images/subheropic.jpg"
-              className="w-150 h-80 rounded-2xl object-cover"
+              src="/images/myaboutimage.jpeg"
+              className="w-150 h-80 rounded-2xl object-cover "
               alt=""
             />
-          </div>
+          </div> */}
         </div>
       </div>
     </>
